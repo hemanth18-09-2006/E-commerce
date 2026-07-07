@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopNest - Checkout</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box" style="width:500px; max-width:95%;">
+            <h1><i class="fas fa-credit-card"></i> Checkout</h1>
+            <hr style="margin:15px 0;">
+            <div id="checkoutItems" style="margin:20px 0;"></div>
+            <hr style="margin:15px 0;">
+            <h3 id="totalAmount" style="text-align:right; color:#2874F0; margin:15px 0;">
+                Total: ₹0
+            </h3>
+            <button onclick="placeOrder()" style="margin-top:10px;">
+                <i class="fas fa-check"></i> Place Order
+            </button>
+            <a href="address.html" style="display:block; text-align:center; margin-top:10px; text-decoration:none; color:#2874F0;">
+                <i class="fas fa-map-marker-alt"></i> Add/Update Address
+            </a>
+            <a href="cart.html" style="display:block; text-align:center; margin-top:10px; text-decoration:none; color:#2874F0;">
+                <i class="fas fa-arrow-left"></i> Back to Cart
+            </a>
+        </div>
+    </div>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

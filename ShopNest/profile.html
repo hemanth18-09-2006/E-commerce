@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopNest - Profile</title>
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <h1><i class="fas fa-user"></i> My Profile</h1>
+            <hr style="margin:15px 0;">
+            <label style="display:block; text-align:left; font-weight:bold; margin-top:10px;">
+                <i class="fas fa-user"></i> Full Name
+            </label>
+            <input type="text" id="name" placeholder="Enter your name">
+            
+            <label style="display:block; text-align:left; font-weight:bold; margin-top:10px;">
+                <i class="fas fa-envelope"></i> Email
+            </label>
+            <input type="email" id="email" placeholder="Enter your email">
+            
+            <button onclick="updateProfile()" style="margin-top:15px;">
+                <i class="fas fa-save"></i> Update Profile
+            </button>
+            <a href="address.html" style="display:block; text-align:center; margin-top:10px; text-decoration:none; color:#2874F0;">
+                <i class="fas fa-map-marker-alt"></i> Manage Address
+            </a>
+            <a href="home.html" style="display:block; text-align:center; margin-top:10px; text-decoration:none; color:#2874F0;">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+        </div>
+    </div>
+    <script src="js/profile.js"></script>
+</body>
+</html>

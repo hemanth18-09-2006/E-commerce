@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopNest - Products</title>
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <h2>🛍️ ShopNest</h2>
+        <input type="text" id="search" placeholder="🔍 Search products...">
+        <div class="nav-links">
+            <a href="home.html"><i class="fas fa-home"></i> Home</a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart <span id="cartCount">0</span></a>
+        </div>
+    </nav>
+    <div class="products" id="products">
+        <!-- Category title and products will be injected here -->
+    </div>
+    
+    <!-- Show clear filter button if category is filtered -->
+    <div id="filterActions" style="text-align:center; padding-bottom:20px;"></div>
+    
+    <script src="js/products.js"></script>
+</body>
+</html>

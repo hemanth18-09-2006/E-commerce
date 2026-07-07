@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest - Home</title>
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">🛍️ ShopNest</div>
+        <div class="search">
+            <input type="text" placeholder="Search products..." id="homeSearch">
+        </div>
+        <ul>
+            <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="products.html"><i class="fas fa-box"></i> Products</a></li>
+            <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart <span id="navCartCount">0</span></a></li>
+            <li><a href="orders.html"><i class="fas fa-list"></i> Orders</a></li>
+            <li><a href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+        </ul>
+        <div class="user-area">
+            <span id="username"></span>
+            <button id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Welcome to ShopNest</h1>
+        <p>Everything you need in one place.</p>
+        <a href="products.html"><button>Shop Now</button></a>
+    </section>
+
+    <section class="categories">
+        <h2>Shop by Category</h2>
+        <div class="category-container">
+            <div class="card" data-category="Mobiles" onclick="goToCategory('Mobiles')">
+                📱<h3>Mobiles</h3>
+            </div>
+            <div class="card" data-category="Laptops" onclick="goToCategory('Laptops')">
+                💻<h3>Laptops</h3>
+            </div>
+            <div class="card" data-category="Fashion" onclick="goToCategory('Fashion')">
+                👕<h3>Fashion</h3>
+            </div>
+            <div class="card" data-category="Watches" onclick="goToCategory('Watches')">
+                ⌚<h3>Watches</h3>
+            </div>
+            <div class="card" data-category="Shoes" onclick="goToCategory('Shoes')">
+                👟<h3>Shoes</h3>
+            </div>
+            <div class="card" data-category="Electronics" onclick="goToCategory('Electronics')">
+                📺<h3>Electronics</h3>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 ShopNest. All rights reserved.</p>
+    </footer>
+
+    <script src="js/home.js"></script>
+</body>
+</html>
